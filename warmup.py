@@ -3,12 +3,13 @@ def sum_even(numbers: list) -> int:
     Return 0 if the list is empty or has no even numbers.
     """
     total = 0
-    for n in numbers:
-        if not isinstance(n, int):
-            continue
+    index = 0
 
-        if n % 2 == 0:
-            total += n
+    while index < len(numbers):
+        current = numbers[index]
+        if isinstance(current, int) and current % 2 == 0:
+            total += current
+        index += 1
 
     return total
 
